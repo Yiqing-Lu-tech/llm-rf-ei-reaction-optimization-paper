@@ -1,0 +1,20 @@
+name: coupling-bo
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - rdkit=2023.9.5
+  - numpy=1.26.*
+  - pandas=2.2.*
+  - scikit-learn=1.4.*
+  - scipy=1.12.*
+  - pyyaml=6.0.*
+  - openjdk=17     # py2opsin 依赖本地 Java 运行时解析 IUPAC 名
+  - pip
+  - pip:
+      - torch==2.2.2       # 仅用于 .pt 轨迹文件读写，无需 GPU
+      - py2opsin==2.0.0
+      - openai>=1.30.0     # 壁仞 API 为 OpenAI-compatible 协议
+      - botorch==0.10.0    # P3 进阶 MixedSingleTaskGP 使用
+      - gpytorch==1.11

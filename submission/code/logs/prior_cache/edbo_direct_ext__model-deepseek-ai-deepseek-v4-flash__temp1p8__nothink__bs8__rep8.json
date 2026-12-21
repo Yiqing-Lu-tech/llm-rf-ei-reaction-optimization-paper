@@ -1,0 +1,28 @@
+{
+  "Base_SMILES": {
+    "O=C([O-])C(C)(C)C.[Cs+]": 8.5,
+    "O=C([O-])C(C)(C)C.[K+]": 9.0,
+    "O=C([O-])C.[Cs+]": 7.0,
+    "O=C([O-])C.[K+]": 7.5
+  },
+  "Ligand_SMILES": {
+    "C1(P(C2CCCCC2)C3CCCCC3)=CC=CC=C1C4=CC=CC=C4": 7.5,
+    "P(C1=CC=CC=C1)(C2CCCCC2)C3=CC=CC=C3": 6.0
+  },
+  "Solvent_SMILES": {
+    "CC(N(C)C)=O": 6.0,
+    "CC1=CC=C(C)C=C1": 3.0,
+    "CCCC#N": 5.5,
+    "CCCCOC(C)=O": 4.5
+  },
+  "Concentration": {
+    "0.057": 10.0,
+    "0.1": 8.0,
+    "0.153": 6.0
+  },
+  "Temp_C": {
+    "105": 4.0,
+    "120": 2.0,
+    "90": 5.0
+  }
+}

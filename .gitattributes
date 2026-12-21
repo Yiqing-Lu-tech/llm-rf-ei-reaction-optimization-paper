@@ -1,0 +1,7 @@
+paper_datasets/_raw/* -text
+submission/external/gollum_data/* -text
+submission/external/matbench_data/* -text
+submission/external/additional_data/raw/** -text
+submission/code/logs/prior_cache/*.json -text
+submission/results/supporting/cross_domain*/priors/*.json -text
+submission/results/supporting/cross_domain*/priors/*.npy -text

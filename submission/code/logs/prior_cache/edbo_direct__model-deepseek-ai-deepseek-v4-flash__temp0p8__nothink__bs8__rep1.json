@@ -1,0 +1,38 @@
+{
+  "Base_SMILES": {
+    "O=C([O-])C(C)(C)C.[Cs+]": 8.0,
+    "O=C([O-])C(C)(C)C.[K+]": 7.5,
+    "O=C([O-])C.[Cs+]": 5.0,
+    "O=C([O-])C.[K+]": 4.5
+  },
+  "Ligand_SMILES": {
+    "CC(C)(C)P(C1=CC=CC=C1)C(C)(C)C": 6.5,
+    "CC(C)C1=CC(C(C)C)=C(C(C(C)C)=C1)C2=C(P(C3CCCCC3)C4CCCCC4)C(OC)=CC=C2OC": 8.5,
+    "CC(C1=C(C2=CC=CC=C2P(C3CCCCC3)C4CCCCC4)C(C(C)C)=CC(C(C)C)=C1)C": 8.0,
+    "CC(OC1=C(P(C2CCCCC2)C3CCCCC3)C(OC(C)C)=CC=C1)C": 7.5,
+    "CN(C)C1=CC=CC(N(C)C)=C1C2=CC=CC=C2P(C(C)(C)C)C3=CC=CC=C3": 7.0,
+    "CP(C)C1=CC=CC=C1": 3.0,
+    "CP(C1=CC=CC=C1)C2=CC=CC=C2": 4.0,
+    "C[C@]1(O2)O[C@](C[C@]2(C)P3C4=CC=CC=C4)(C)O[C@]3(C)C1": 2.5,
+    "FC(F)(F)C1=CC(P(C2=C(C3=C(C(C)C)C=C(C(C)C)C=C3C(C)C)C(OC)=CC=C2OC)C4=CC(C(F)(F)F)=CC(C(F)(F)F)=C4)=CC(C(F)(F)F)=C1": 8.5,
+    "P(C1=CC=CC=C1)(C2=CC=CC=C2)C3=CC=CC=C3": 6.0,
+    "P(C1=CC=CO1)(C2=CC=CO2)C3=CC=CO3": 3.5,
+    "P(C1CCCCC1)(C2CCCCC2)C3CCCCC3": 7.5
+  },
+  "Solvent_SMILES": {
+    "CC(N(C)C)=O": 8.0,
+    "CC1=CC=C(C)C=C1": 3.5,
+    "CCCC#N": 6.0,
+    "CCCCOC(C)=O": 5.5
+  },
+  "Concentration": {
+    "0.057": 5.0,
+    "0.1": 6.5,
+    "0.153": 7.5
+  },
+  "Temp_C": {
+    "105": 7.0,
+    "120": 8.5,
+    "90": 5.5
+  }
+}

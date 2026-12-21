@@ -1,0 +1,57 @@
+{
+  "edbo_aryl": {
+    "url": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data/aryl_amination/experiment_index.csv",
+    "path": "paper_datasets/_raw/aryl_amination.csv",
+    "sha256": "88e47ff4ebcd1dac2316eef39813e56933823e05b70a30101d0a2d4edd89c485",
+    "candidates": 3955
+  },
+  "edbo_direct": {
+    "url": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data/direct_arylation/experiment_index.csv",
+    "path": "paper_datasets/_raw/direct_arylation.csv",
+    "sha256": "2e07b31fdc537098feb11cbf53dacdbaeffcb946b565144d77edaeb8d97bddfd",
+    "candidates": 1728
+  },
+  "edbo_direct_ext": {
+    "url": "https://raw.githubusercontent.com/b-shields/edbo/9b41eac3f6d9e520547702fd5b0c7ef6441625a4/experiments/data/direct_arylation_extended/experiment_index.csv",
+    "path": "paper_datasets/_raw/direct_arylation_extended.csv",
+    "sha256": "58513d74b0e2e266b498895cdc3f185a08566af597249d8f02c538dff454c402",
+    "candidates": 256
+  },
+  "oer": {
+    "url": "https://raw.githubusercontent.com/schwallergroup/gollum/c418d7ed3c17e5995f503f6df7c26e9f7c58d09f/data/oer/oer_data.csv",
+    "path": "submission/external/gollum_data/oer_data.csv",
+    "sha256": "5421a8c9617468967defd500c33ae62eb3edfd16356bb299c104f07551632943",
+    "candidates": 2121
+  },
+  "photoswitch": {
+    "url": "https://raw.githubusercontent.com/schwallergroup/gollum/c418d7ed3c17e5995f503f6df7c26e9f7c58d09f/data/molecules/photoswitches.csv.gz",
+    "path": "submission/external/gollum_data/photoswitches.csv.gz",
+    "sha256": "c0a0df97732d8bdd12e2093e6602135e261378a2e1bf895f829aee8849004525",
+    "candidates": 392
+  },
+  "perovskites": {
+    "url": "https://ml.materialsproject.org/projects/matbench_perovskites.json.gz",
+    "path": "submission/external/matbench_data/matbench_perovskites.json.gz",
+    "sha256": "4641e2417f8ec8b50096d2230864468dfa08278dc9d257c327f65d0305278483",
+    "candidates": 18928
+  },
+  "matbench_expt_gap": {
+    "url": "https://ml.materialsproject.org/projects/matbench_expt_gap.json.gz",
+    "path": "submission/external/additional_data/raw/matbench_expt_gap.json.gz",
+    "sha256": "783e7d1461eb83b00b2f2942da4b95fda5e58a0d1ae26b581c24cf8a82ca75b2",
+    "candidates": 4604
+  },
+  "matbench_mp_gap": {
+    "url": "https://ml.materialsproject.org/projects/matbench_mp_gap.json.gz",
+    "path": "submission/external/additional_data/raw/matbench_mp_gap.json.gz",
+    "sha256": "58b65746bd88329986ed66031a2ac1369c7c522f7bc9f9081528e07097c2c057",
+    "candidates": 20000
+  },
+  "jarvis_2d_gap": {
+    "url": "https://ndownloader.figshare.com/files/38521268",
+    "archive_member": "d2-12-12-2022.json",
+    "path": "submission/external/additional_data/raw/jarvis_2d_extract/d2-12-12-2022.json",
+    "sha256": "6e1da0887fc2599a2cf9e278e6f284083a6eec5ef06e98b423fa4aaea5479335",
+    "candidates": 1103
+  }
+}

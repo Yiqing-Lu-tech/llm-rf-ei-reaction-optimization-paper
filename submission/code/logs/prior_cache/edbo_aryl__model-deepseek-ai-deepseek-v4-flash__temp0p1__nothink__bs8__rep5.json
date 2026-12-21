@@ -1,0 +1,54 @@
+{
+  "Aryl_halide_SMILES": {
+    "Brc1ccccn1": 6.0,
+    "Brc1cccnc1": 6.0,
+    "CCc1ccc(Br)cc1": 7.5,
+    "CCc1ccc(Cl)cc1": 5.0,
+    "CCc1ccc(I)cc1": 9.0,
+    "COc1ccc(Br)cc1": 7.0,
+    "COc1ccc(Cl)cc1": 4.5,
+    "COc1ccc(I)cc1": 8.5,
+    "Clc1ccccn1": 4.0,
+    "Clc1cccnc1": 4.0,
+    "FC(F)(F)c1ccc(Br)cc1": 7.5,
+    "FC(F)(F)c1ccc(Cl)cc1": 5.0,
+    "FC(F)(F)c1ccc(I)cc1": 9.0,
+    "Ic1ccccn1": 6.5,
+    "Ic1cccnc1": 6.5
+  },
+  "Additive_SMILES": {
+    "C(N(Cc1ccccc1)c2ccon2)c3ccccc3": 4.0,
+    "C(N(Cc1ccccc1)c2oncc2)c3ccccc3": 4.0,
+    "CCOC(=O)c1cc(C)on1": 5.0,
+    "CCOC(=O)c1ccon1": 5.0,
+    "CCOC(=O)c1cnoc1C": 5.0,
+    "CCOC(=O)c1conc1": 5.0,
+    "CCOC(=O)c1onc(C)c1": 5.0,
+    "CCOC(=O)c1onc(OC)c1": 5.0,
+    "COC(=O)c1cc(on1)c2occc2": 2.0,
+    "COC(=O)c1cc(on1)c2sccc2": 2.0,
+    "COC(=O)c1oncc1": 2.0,
+    "Cc1cc(on1)c2ccccc2": 2.0,
+    "Cc1ccon1": 2.0,
+    "Cc1onc(C)c1": 2.0,
+    "Cc1onc(c1)n2cccc2": 2.0,
+    "Cc1oncc1": 2.0,
+    "Fc1cccc(F)c1c2oncc2": 3.0,
+    "o1cc(cn1)c2ccccc2": 2.5,
+    "o1cc2ccccc2n1": 2.0,
+    "o1ccc(n1)c2ccccc2": 2.5,
+    "o1ncc2ccccc12": 2.0,
+    "o1nccc1c2ccccc2": 2.5
+  },
+  "Base_SMILES": {
+    "CN(C)/C(N(C)C)=N\\C(C)(C)C": 5.0,
+    "CN(C)P(N(C)C)(N(C)C)=NP(N(C)C)(N(C)C)=NCC": 4.0,
+    "CN1CCCN2CCCN=C12": 6.5
+  },
+  "Ligand_SMILES": {
+    "CC(C)C(C=C(C(C)C)C=C1C(C)C)=C1C2=CC=CC=C2P(C(C)(C)C)C(C)(C)C": 8.5,
+    "CC(C)C1=CC(C(C)C)=CC(C(C)C)=C1C2=C(P(C(C)(C)C)C(C)(C)C)C(OC)=CC=C2OC": 7.5,
+    "CC(C)C1=CC(C(C)C)=CC(C(C)C)=C1C2=C(P(C3CCCCC3)C4CCCCC4)C=CC=C2": 7.0,
+    "CC(C1=C(C2=C(OC)C=CC(OC)=C2P(C34CC5CC(C4)CC(C5)C3)C67CC8CC(C7)CC(C8)C6)C(C(C)C)=CC(C(C)C)=C1)C": 6.0
+  }
+}
